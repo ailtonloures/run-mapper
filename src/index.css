@@ -1,0 +1,66 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root,
+[data-theme="dark"] {
+  --color-canvas: #090c12;
+  --color-surface: #131823;
+  --color-surface-elevated: rgba(19, 24, 35, 0.9);
+  --color-text-primary: #f8fafc;
+  --color-text-secondary: #94a3b8;
+  --color-accent: #a3e635;
+  --color-accent-secondary: #22d3ee;
+  --color-marker: #f43f5e;
+  --color-warning: #f59e0b;
+  --color-border: rgba(148, 163, 184, 0.2);
+}
+
+[data-theme="light"] {
+  --color-canvas: #f8fafc;
+  --color-surface: #ffffff;
+  --color-surface-elevated: rgba(255, 255, 255, 0.92);
+  --color-text-primary: #0f172a;
+  --color-text-secondary: #475569;
+  --color-accent: #65a30d;
+  --color-accent-secondary: #0284c7;
+  --color-marker: #e11d48;
+  --color-warning: #d97706;
+  --color-border: rgba(15, 23, 42, 0.14);
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100dvh;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    background-color: var(--color-canvas);
+    color: var(--color-text-primary);
+  }
+}
+
+@layer utilities {
+  .h-dvh-screen {
+    height: 100dvh;
+  }
+
+  .min-h-dvh-screen {
+    min-height: 100dvh;
+  }
+
+  .hud-surface {
+    background-color: var(--color-surface-elevated);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid var(--color-border);
+  }
+
+  .metric-readout {
+    font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas,
+      "Liberation Mono", "Courier New", monospace;
+    font-variant-numeric: tabular-nums;
+  }
+}
