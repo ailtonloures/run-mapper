@@ -1,5 +1,5 @@
 # Stage 1: Build the Vite + React + TypeScript PWA
-FROM node:22-alpine AS builder
+FROM --platform=$BUILDPLATFORM node:22-alpine AS builder
 
 WORKDIR /app
 
