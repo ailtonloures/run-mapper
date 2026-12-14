@@ -2,7 +2,11 @@
 
 Planejador de rotas de corrida **100% local-first** como Progressive Web App (PWA). Crie trajetos diretamente no mapa, acompanhe sua meta de distância em tempo real (`5K`, `10K`, `15K`, `21.1K` ou personalizada), visualize marcações automáticas de splits a cada `1 km`, salve sua biblioteca de rotas no navegador (IndexedDB) e exporte arquivos **GPX 1.1** prontos para Strava, Garmin, Coros e Apple Watch — sem backend, sem login e funcionando offline.
 
-![Planejador de rotas](docs/screenshots/image.png)
+<p align="center">
+  <img src="docs/screenshots/image1.jpeg" alt="Planejador de rotas (mobile 1)" width="280" />
+  &nbsp;&nbsp;
+  <img src="docs/screenshots/image2.jpeg" alt="Planejador de rotas (mobile 2)" width="280" />
+</p>
 
 ---
 
